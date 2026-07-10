@@ -4,7 +4,7 @@ This repository provides the **binned primordial bispectrum shape** reconstructe
 
 ## Theory
 We measure the bispectrum shape function, $\hat S(x, y)$, on a two-dimensional grid of triangle configurations,
-$$x = k_1/k_3, \qquad y = k_2/k_3, \qquad k_1 \le k_2 \le k_3,$$
+$$x = k_1/k_3, \, y = k_2/k_3, \, k_1 \le k_2 \le k_3,$$
 along with its simulation-calibrated covariance. This can be *immediately* compared to any *scale-invariant* theoretical shape, with no need for a CMB likelihood, mask, or map-level analysis.
 
 ## Datafile
